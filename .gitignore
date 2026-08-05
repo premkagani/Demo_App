@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Angular build cache
+frontend/.angular/
+frontend/dist/
+frontend/node_modules/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# .NET
+bin/
+obj/
+publish/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
